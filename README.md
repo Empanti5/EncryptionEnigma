@@ -48,8 +48,7 @@ Punctuation isn't included in this cipher, maybe I will add it if I can be bothe
 There is also a strhandle function left in as that was used in previous versions that are no longer used. I personally was proud of this function but it was predictable and had a vulnerability that
 could be exploited so was cut out when implementing shuffle feature. 
 
-
-
+This cipher also isn't practicable as it converts data but multiplying it by 5. So if a conversion of this cipher were to be used to encrypt data, 10mb of data would turn into 50mb of data. It's only real use is so conversation over the web.
 
 NOTE: If your computer or device is being monitored while typing the password, that is a way that your exchanges can be cracked. Ie. viruses, bugs, using machines not owned by you. etc.
 
