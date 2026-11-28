@@ -1,6 +1,11 @@
 # EncryptionEnigma
 Encryption Program that uses rolling codebook to cipher.
 
+This is a password-based, authenticated, polyalphabetic substitution stream cipher. That outputs only plaintext characters
+
+Input permitted "ABCDEFGHIJKLMNOPQRSTUVWXYZabcedfghijklmnopqrstuvwxz1234567890 " (Note space character is permitted)
+Output "ABCDEFGHIJKLMNOPQRSTUVWXYZabcedfghijklmnopqrstuvwxz1234567890"
+
 DISCLAIMER:
 
 Encryption program is a passion project of mine over a decade. 
@@ -37,8 +42,7 @@ or a file on a computer rather than brute forcing the cipher.
 FEATURES included are padding to hide the length, uses of hash and MAC to improve security and 
 authentication of receiver. 
 
-Punctuation isn't included in this cipher, maybe I will add it if I can be bothered. Characters
-permitted are "ABCDEFGHIJKLMNOPQRSTUVWXYZabcedfghijklmnopqrstuvwxz1234567890 ". Note space is included.
+Punctuation isn't included in this cipher, maybe I will add it if I can be bothered.
 
 
 There is also a strhandle function left in as that was used in previous versions that are no longer used. I personally was proud of this function but it was predictable and had a vulnerability that
